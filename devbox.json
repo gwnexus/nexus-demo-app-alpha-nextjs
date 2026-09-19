@@ -55,6 +55,7 @@
     "fd": "latest",
     "gh": "2.52.0",
     "go": "1.22.5",
+    "gitleaks": "latest",
     "jq": "latest",
     "sd": "latest",
     "bat": "0.24.0",
