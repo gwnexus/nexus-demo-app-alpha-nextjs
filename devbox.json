@@ -30,6 +30,7 @@
     "jq": "latest",
     "bat": "0.24.0",
     "fzf": "0.54.0",
+    "gh": "2.52.0",
     "git": "latest",
     "glow": "1.5.1",
     "pnpm": "latest",
