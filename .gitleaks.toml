@@ -3,6 +3,18 @@
 
 title = "nexus-demo-app-alpha gitleaks config"
 
+# Without this, a custom config replaces the built-in ruleset and gitleaks
+# runs with zero rules.
+[extend]
+useDefault = true
+
+[[rules]]
+  id = "nexus-token"
+  description = "Nexus token (personal, node, command, runner, SIEM or project)"
+  regex = '''\bnxs_[a-z]{2,12}_[A-Za-z0-9_-]{40,}'''
+  entropy = 3.5
+  keywords = ["nxs_"]
+
 [allowlist]
   description = "Global allowlist"
   # Sentry DSNs are public identifiers, not secrets
